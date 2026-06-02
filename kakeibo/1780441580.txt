@@ -1,0 +1,9 @@
+スマホブラウザでアプリを開く（Vercelで公開したNext.js）
+        ↓
+レシート撮影・選択してアップロード
+        ↓
+[Vercel上のAPI] → Claude APIで読取・区分分け
+        ↓
+画像はSupabase Storage / 明細はSupabase DBに保存
+        ↓
+月合計・区分別円グラフを画面表示

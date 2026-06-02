@@ -1,0 +1,12 @@
+kakeibo/
+├── package.json
+├── .env.local
+├── app/
+│   ├── page.tsx              ← トップ画面（一覧・グラフ）
+│   ├── upload/
+│   │   └── page.tsx          ← 撮影・アップロード画面
+│   └── api/
+│       └── analyze/
+│           └── route.ts      ← レシート解析API
+└── lib/
+    └── supabase.ts
